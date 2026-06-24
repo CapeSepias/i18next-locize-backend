@@ -35,7 +35,7 @@
   "types": "./index.d.ts",
   "devDependencies": {
     "@babel/cli": "7.16.8",
-    "@babel/core": "7.16.10",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.16.11",
     "babel-plugin-add-module-exports": "1.0.4",
     "browserify": "17.0.0",
